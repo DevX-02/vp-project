@@ -1,0 +1,1027 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Sagar ❤️</title>
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+font-family:Georgia,serif;
+background:#fff5f7;
+color:#4a2633;
+overflow-x:hidden
+}
+
+.hero{
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:25px;
+background:linear-gradient(135deg,#ffe0ea,#fff5f7,#ffe9d6)
+}
+
+.hero-box{
+max-width:700px;
+padding:50px 30px;
+background:#ffffffc9;
+border-radius:35px;
+box-shadow:0 20px 60px #b84d7025
+}
+
+.small{
+letter-spacing:3px;
+text-transform:uppercase;
+font-size:13px;
+color:#b84d70
+}
+
+h1{
+font-size:clamp(50px,10vw,90px);
+color:#d83f6d;
+margin:20px 0
+}
+
+.hero p{
+font-size:21px;
+line-height:1.8
+}
+
+.btn{
+border:0;
+background:#e94f7c;
+color:white;
+padding:15px 28px;
+border-radius:30px;
+font-size:17px;
+cursor:pointer;
+margin-top:20px
+}
+
+.btn:hover{
+transform:scale(1.06);
+background:#d93665
+}
+
+section{
+padding:80px 7%;
+max-width:1100px;
+margin:auto
+}
+
+.title{
+text-align:center;
+margin-bottom:45px
+}
+
+.title h2{
+font-size:clamp(32px,6vw,50px);
+color:#c83f67;
+margin:10px
+}
+
+.title p{
+font-size:17px;
+color:#795763
+}
+
+.story{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:25px
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:25px;
+box-shadow:0 10px 30px #96325018;
+line-height:1.8
+}
+
+.card h3{
+color:#d83f6d;
+margin-bottom:12px
+}
+
+.timeline{
+display:grid;
+gap:18px
+}
+
+.timeline div{
+background:white;
+padding:25px;
+border-left:5px solid #e94f7c;
+border-radius:0 20px 20px 0;
+box-shadow:0 8px 25px #96325015
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:15px
+}
+
+.gallery img{
+width:100%;
+height:330px;
+object-fit:cover;
+border-radius:22px;
+cursor:pointer;
+transition:.4s;
+box-shadow:0 8px 25px #0002
+}
+
+.gallery img:hover{
+transform:scale(1.04)
+}
+
+.reasons{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px
+}
+
+.reason{
+background:white;
+padding:28px;
+text-align:center;
+border-radius:25px;
+box-shadow:0 10px 30px #96325018
+}
+
+.reason .emoji{
+font-size:42px;
+margin-bottom:12px
+}
+
+.reason h3{
+color:#c83f67;
+margin-bottom:10px
+}
+
+.reason p{
+line-height:1.6
+}
+
+.quiz{
+background:white;
+padding:30px;
+margin:20px 0;
+border-radius:25px;
+box-shadow:0 10px 30px #96325018
+}
+
+.quiz h3{
+color:#c83f67;
+margin-bottom:15px
+}
+
+.options{
+display:flex;
+flex-wrap:wrap;
+gap:10px
+}
+
+.options button{
+border:1px solid #ffc0d0;
+background:#fff0f4;
+color:#c83f67;
+padding:12px 18px;
+border-radius:25px;
+cursor:pointer
+}
+
+.result{
+margin-top:15px;
+font-weight:bold;
+min-height:25px
+}
+
+.game{
+max-width:500px;
+margin:auto;
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:10px
+}
+
+.game-card{
+height:100px;
+background:#e94f7c;
+color:white;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:30px;
+border-radius:15px;
+cursor:pointer
+}
+
+.game-card.open{
+background:white;
+color:#e94f7c;
+border:3px solid #e94f7c
+}
+
+.letter{
+background:white;
+padding:40px;
+border-radius:30px;
+font-size:19px;
+line-height:2;
+box-shadow:0 15px 45px #96325018
+}
+
+.letter p{
+margin-bottom:20px
+}
+
+.highlight{
+text-align:center;
+font-size:27px;
+color:#d83f6d
+}
+
+footer{
+text-align:center;
+padding:50px 20px;
+background:#442531;
+color:white
+}
+
+.heart{
+position:fixed;
+bottom:-30px;
+font-size:25px;
+animation:float 6s linear forwards;
+pointer-events:none;
+z-index:100
+}
+
+@keyframes float{
+0%{transform:translateY(0);opacity:0}
+20%{opacity:1}
+100%{transform:translateY(-110vh);opacity:0}
+}
+
+.secret{
+display:none;
+text-align:center;
+margin-top:25px;
+padding:30px;
+background:#ffe1eb;
+border-radius:25px
+}
+
+.secret.show{
+display:block
+}
+
+@media(max-width:700px){
+
+.story{
+grid-template-columns:1fr
+}
+
+.gallery{
+grid-template-columns:repeat(2,1fr)
+}
+
+.gallery img{
+height:240px
+}
+
+.reasons{
+grid-template-columns:1fr
+}
+
+section{
+padding:60px 18px
+}
+
+.letter{
+padding:25px;
+font-size:17px
+}
+
+}
+</style>
+</head>
+
+
+<body>
+
+
+<!-- START -->
+
+<div class="hero">
+
+<div class="hero-box">
+
+<div class="small">
+A Little Surprise From Your Pillu 💌
+</div>
+
+<h1>For Sagar ❤️</h1>
+
+<p>
+Not because it's your birthday.<br>
+Not because I need a reason.<br><br>
+
+<strong>
+Just because you are one of the most special people in my life.
+</strong>
+</p>
+
+<p>
+From Your Pillu — <strong>Vaishnavi</strong> 🫶
+</p>
+
+<button class="btn" onclick="startJourney()">
+Open Our Little World ✨
+</button>
+
+</div>
+
+</div>
+
+
+<!-- STORY -->
+
+<section id="story">
+
+<div class="title">
+
+<div class="small">Our Story</div>
+
+<h2>It Started With A Friendship ❤️</h2>
+
+<p>
+And somehow, you became my favourite person.
+</p>
+
+</div>
+
+
+<div class="story">
+
+<div class="card">
+
+<h3>20 September ❤️</h3>
+
+<p>
+The day we first met.
+
+Two people who started as friends,
+without knowing that this friendship
+would become such a beautiful part
+of our lives.
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h3>And Then… Us 🫶</h3>
+
+<p>
+Somewhere between our conversations,
+memories, travelling, food,
+laughter and everything in between…
+
+you became my special person.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- JOURNEY -->
+
+<section>
+
+<div class="title">
+
+<div class="small">Our Journey</div>
+
+<h2>From Then To Now ✨</h2>
+
+</div>
+
+
+<div class="timeline">
+
+<div>
+<strong>20 September 2020 ❤️</strong>
+<p>The day we met for the first time.</p>
+</div>
+
+<div>
+<strong>From Friends To Something Special 🫶</strong>
+<p>
+Somewhere along the way,
+you became my favourite person.
+</p>
+</div>
+
+<div>
+<strong>All The Little Things 🤍</strong>
+<p>
+Your care. Your love. Your respect.
+The way you always try to make me comfortable.
+</p>
+</div>
+
+<div>
+<strong>Six Years Of Us 🥹</strong>
+<p>
+20 September 2026.
+Six beautiful years of memories.
+</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- PHOTOS -->
+
+<section>
+
+<div class="title">
+
+<div class="small">Our Memories</div>
+
+<h2>Little Moments, Big Feelings 📸</h2>
+
+<p>
+Click any photo to see it bigger ❤️
+</p>
+
+</div>
+
+
+<div class="gallery">
+
+<img src="C:\vp project\photos\photo1.jpg.jpeg">
+<img src="C:\vp project\photos\photo2.jpg.jpeg">
+<img src="C:\vp project\photos\photo3.jpg.jpeg">
+<img src="C:\vp project\photos\photo4.jpg.jpeg">
+<img src="C:\vp project\photos\photo5.jpg.jpeg">
+<img src="C:\vp project\photos\photo6.jpg.jpeg">
+<img src="C:\vp project\photos\photo7.jpg.jpeg">
+<img src="C:\vp project\photos\photo8.jpg.jpeg">
+<img src="C:\vp project\photos\photo9.jpg.jpeg">
+<img src="C:\vp project\photos\photo10.jpg.jpeg">
+
+</div>
+
+</section>
+
+
+<!-- WHY SAGAR -->
+
+<section>
+
+<div class="title">
+
+<div class="small">Things I Love About You</div>
+
+<h2>Why You're My Favourite Person ❤️</h2>
+
+</div>
+
+
+<div class="reasons">
+
+<div class="reason">
+<div class="emoji">🤍</div>
+<h3>Your Care</h3>
+<p>
+You care about me in all
+the little ways that matter.
+</p>
+</div>
+
+<div class="reason">
+<div class="emoji">🫶</div>
+<h3>Your Comfort</h3>
+<p>
+When I'm with you,
+you always try to make me comfortable.
+</p>
+</div>
+
+<div class="reason">
+<div class="emoji">🌷</div>
+<h3>Your Respect</h3>
+<p>
+The respect you give me
+means more than I can explain.
+</p>
+</div>
+
+<div class="reason">
+<div class="emoji">❤️</div>
+<h3>Your Love</h3>
+<p>
+You make me feel loved,
+valued and special.
+</p>
+</div>
+
+<div class="reason">
+<div class="emoji">🚗</div>
+<h3>Our Adventures</h3>
+<p>
+You take me to so many places
+and give me beautiful memories.
+</p>
+</div>
+
+<div class="reason">
+<div class="emoji">🍕😂</div>
+<h3>My Food Partner</h3>
+<p>
+I ask for something to eat…
+and somehow the answer is YES!
+</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- QUIZ -->
+
+<section>
+
+<div class="title">
+
+<div class="small">Let's Play 😏</div>
+
+<h2>How Well Do You Know Your Pillu?</h2>
+
+</div>
+
+
+<div class="quiz">
+
+<h3>
+Q1. Who is Sagar's favourite person? 😏
+</h3>
+
+<div class="options">
+
+<button onclick="answer(this,true)">
+Vaishnavi ❤️
+</button>
+
+<button onclick="answer(this,false)">
+Pizza 🍕
+</button>
+
+<button onclick="answer(this,false)">
+Google 😂
+</button>
+
+</div>
+
+<p class="result"></p>
+
+</div>
+
+
+<div class="quiz">
+
+<h3>
+Q2. What does Pillu love most about Sagar?
+</h3>
+
+<div class="options">
+
+<button onclick="answer(this,true)">
+His Care, Love & Respect 🫶
+</button>
+
+<button onclick="answer(this,false)">
+His Wi-Fi Password 😂
+</button>
+
+<button onclick="answer(this,false)">
+His Phone 😭
+</button>
+
+</div>
+
+<p class="result"></p>
+
+</div>
+
+
+<div class="quiz">
+
+<h3>
+Q3. What is the most dangerous sentence for Sagar? 😂
+</h3>
+
+<div class="options">
+
+<button onclick="answer(this,true)">
+Sagar, mujhe kuch khana hai 🍕
+</button>
+
+<button onclick="answer(this,false)">
+Good Night
+</button>
+
+<button onclick="answer(this,false)">
+Let's Go Home
+</button>
+
+</div>
+
+<p class="result"></p>
+
+</div>
+
+</section>
+
+
+<!-- GAME -->
+
+<section>
+
+<div class="title">
+
+<div class="small">Mini Game 🎮</div>
+
+<h2>Find Our Hearts 💕</h2>
+
+<p>Match all the pairs!</p>
+
+</div>
+
+
+<div class="game" id="game"></div>
+
+<br>
+
+<center>
+
+<button class="btn" onclick="unlockSurprise()">
+🎁 Unlock Final Surprise
+</button>
+
+</center>
+
+
+<div class="secret" id="secret">
+
+<h2>You Found It! 🥹❤️</h2>
+
+<br>
+
+<p>
+Sagar… you are officially stuck with your Pillu. 😂❤️
+</p>
+
+<br>
+
+<p>
+No returns.  
+No exchanges.  
+Lifetime subscription. 🫶
+</p>
+
+</div>
+
+</section>
+
+
+<!-- LETTER -->
+
+<section>
+
+<div class="title">
+
+<div class="small">One Last Thing</div>
+
+<h2>A Letter For You 💌</h2>
+
+</div>
+
+
+<div class="letter">
+
+<p>Dear Sagar,</p>
+
+<p>
+I don't know exactly when you stopped being
+just a friend and became <strong>my person.</strong>
+</p>
+
+<p>
+But somewhere between all our conversations,
+memories, random outings, food plans
+and all the little things you do for me…
+
+you became incredibly special to me.
+</p>
+
+<p>
+I love the way you care for me.
+
+I love that you always try to make me comfortable.
+
+I love your love.
+
+I love your respect.
+
+And I love all those little things
+that maybe you don't even realise I notice.
+</p>
+
+<p>
+Sometimes I feel like I can't hear anything
+against you, because to me,
+you are not just someone I love.
+
+You are someone I deeply value.
+
+Someone who has become
+a beautiful part of my life.
+</p>
+
+<p>
+This isn't a proposal.
+
+It isn't a birthday wish.
+
+It's simply my little way of telling you…
+</p>
+
+<p class="highlight">
+I'm really, really glad that I met you. ❤️
+</p>
+
+<p>
+Thank you for being my favourite man,
+my comfort person,
+my travel partner,
+my food partner
+and sometimes…
+
+my biggest headache too. 😂❤️
+</p>
+
+<p>
+Whatever life brings,
+I hope we keep collecting
+little moments like these.
+</p>
+
+<p>
+With all my love,
+<br><br>
+<strong>
+Your Pillu — Vaishnavi 🫶
+</strong>
+</p>
+
+</div>
+
+</section>
+
+
+<footer>
+
+<p>
+Made with love, memories
+& a little bit of craziness ❤️
+</p>
+
+<p>
+For Sagar — From Vaishnavi
+</p>
+
+</footer>
+
+
+<script>
+
+/* OPEN STORY */
+
+function startJourney(){
+
+document
+.getElementById("story")
+.scrollIntoView({
+behavior:"smooth"
+});
+
+}
+
+
+/* QUIZ */
+
+function answer(button,correct){
+
+let result=
+button.parentElement
+.nextElementSibling;
+
+if(correct){
+
+result.innerHTML=
+"Correct! 😌❤️ Pillu is proud of you!";
+
+result.style.color="#d83f6d";
+
+}else{
+
+result.innerHTML=
+"Wrong answer! 😂 Try again, Sagar!";
+
+result.style.color="#999";
+
+}
+
+}
+
+
+/* FLOATING HEARTS */
+
+function createHeart(){
+
+let heart=
+document.createElement("div");
+
+heart.className="heart";
+
+let hearts=[
+"❤️","💕","💗","💖","✨","🫶"
+];
+
+heart.innerHTML=
+hearts[
+Math.floor(
+Math.random()*hearts.length
+)
+];
+
+heart.style.left=
+Math.random()*100+"vw";
+
+heart.style.animationDuration=
+(4+Math.random()*5)+"s";
+
+document.body
+.appendChild(heart);
+
+setTimeout(
+function(){
+heart.remove();
+},
+9000
+);
+
+}
+
+setInterval(createHeart,700);
+
+
+/* MEMORY GAME */
+
+let symbols=[
+"❤️","❤️",
+"💕","💕",
+"💗","💗",
+"✨","✨",
+"🫶","🫶",
+"🌷","🌷"
+];
+
+symbols.sort(
+function(){
+return Math.random()-0.5;
+}
+);
+
+let game=
+document.getElementById("game");
+
+let first=null;
+
+let lock=false;
+
+symbols.forEach(
+function(symbol){
+
+let card=
+document.createElement("div");
+
+card.className=
+"game-card";
+
+card.innerHTML="?";
+
+card.dataset.symbol=
+symbol;
+
+card.onclick=
+function(){
+
+if(
+lock ||
+card.classList.contains("open")
+){
+return;
+}
+
+card.classList.add("open");
+
+card.innerHTML=symbol;
+
+if(!first){
+
+first=card;
+
+return;
+
+}
+
+if(
+first.dataset.symbol===
+card.dataset.symbol
+){
+
+first=null;
+
+}else{
+
+lock=true;
+
+let old=first;
+
+setTimeout(
+function(){
+
+old.classList.remove("open");
+
+card.classList.remove("open");
+
+old.innerHTML="?";
+
+card.innerHTML="?";
+
+first=null;
+
+lock=false;
+
+},
+700
+);
+
+}
+
+};
+
+game.appendChild(card);
+
+}
+);
+
+
+/* FINAL SURPRISE */
+
+function unlockSurprise(){
+
+document
+.getElementById("secret")
+.classList.add("show");
+
+document
+.getElementById("secret")
+.scrollIntoView({
+behavior:"smooth"
+});
+
+}
+
+</script>
+
+</body>
+</html>
